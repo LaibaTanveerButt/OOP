@@ -1,13 +1,15 @@
-﻿using Classes___Objects.ClassesObjects;
+﻿//using Classes___Objects.ClassesObjects;
 using Classes___Objects.Constructors;
 using Classes___Objects.Encapsulation;
 //using Classes___Objects.Inheritance;
 using Classes___Objects.Composition;
 using Classes___Objects.Polymorphism;
+using Classes___Objects.Aggregation;
+using Classes___Objects.Abstraction;
 
 
 //Using Employee Class
-Employee emp1= new Employee(1,"Laiba","Se",90000);
+/*Employee emp1= new Employee(1,"Laiba","Se",90000);
 
 Employee emp2 = new Employee(1, "Sara", "SE", 100000);
 
@@ -88,7 +90,7 @@ prod.sellProduct(10);
 std.DisplayDetails();
 
 Rectangle rec = new Rectangle(4.5, 7.2);
-rec.CalculateArea();*/
+rec.CalculateArea();
 
 //Composition
 
@@ -116,6 +118,30 @@ n.sendNotification();
 
 n = new Push();
 n.sendNotification();
+
+
+//Aggregation
+
+Professors prof1 = new Professors("Ali", "B1d", "SE");
+Professors prof2 = new Professors("Ahmed", "B2d", "IT");
+Professors prof3 = new Professors("Badar", "B3d", "CS");
+
+List<Professors> prof = new List<Professors>();
+prof.Add(prof1);
+prof.Add(prof2);
+prof.Add(prof3);
+
+Department dep = new Department("DS", prof);
+dep.Details();*/
+
+
+//Abstraction
+Employee emp = new Developer();
+emp.isEmployee();
+IPayable emp1=new Developer();
+emp1.isPay();
+IReportable reportable = new Developer();
+reportable.isReport();
 
 
 
