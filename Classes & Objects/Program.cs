@@ -3,10 +3,11 @@ using Classes___Objects.Constructors;
 using Classes___Objects.Encapsulation;
 //using Classes___Objects.Inheritance;
 using Classes___Objects.Composition;
-using Classes___Objects.Polymorphism;
+//using Classes___Objects.Polymorphism;
 using Classes___Objects.Aggregation;
 using Classes___Objects.Abstraction;
-
+using Classes___Objects.DependencyInjection;
+using Classes___Objects.ExceptionHandling;
 
 //Using Employee Class
 /*Employee emp1= new Employee(1,"Laiba","Se",90000);
@@ -144,4 +145,12 @@ IReportable reportable = new Developer();
 reportable.isReport();
 
 
+//Dependency Injection
 
+//builder.Services.AddScoped<INotificationService, SMSNotification>();
+
+
+
+//Exception Handling
+Calculator calculator = new Calculator();
+Console.WriteLine(calculator.NumberDivision(7, 9));
